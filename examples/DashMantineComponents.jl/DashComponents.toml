@@ -1,0 +1,21 @@
+[package]
+namespace = "dash_mantine_components"
+prefix = "dmc"
+
+[source]
+repo = "https://github.com/snehilvj/dash-mantine-components"
+tag = "2.8.1"
+components = "src/ts/components"
+bundle = "pypi:dash-mantine-components==2.8.1"
+
+[resources]
+main = "dash_mantine_components.js"
+cdn = "https://unpkg.com/dash_mantine_components@2.8.1/dash_mantine_components/"
+async = ["async-*.js", "dash_mantine_components-charts-shared.js"]
+
+[components]
+exclude_paths = ["**/fragments/**"]
+exclude = ["ChipGroupContext", "NavLinkContext", "RadioGroupContext"]
+
+[types]
+MantineStyleProp = "object"
